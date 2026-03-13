@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="background_dark">#2A2827</color> <!-- Тёмный фон -->
+    <color name="card_dark">#2A2827</color> <!-- Карточки/окна -->
+    <color name="text_white">#FFFFFFFF</color> <!-- Белый текст -->
+    <color name="text_gray">#FFAAAAAA</color> <!-- Серый текст -->
+
+    <!-- Зелёные акценты -->
+    <color name="primary_green">#FF4CAF50</color> <!-- Основной зелёный -->
+    <color name="accent_green">#FF8BC34A</color> <!-- Акцентный зелёный -->
+    <color name="dark_green">#FF2E7D32</color> <!-- Тёмный зелёный -->
+
+    <!-- Дополнительные -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
